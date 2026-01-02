@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>New Year Gift 🎁</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: black;
+      color: white;
+      font-family: monospace;
+    }
+    #gift {
+      font-size: 28px;
+      cursor: pointer;
+      padding: 20px 30px;
+      border: 2px solid white;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+
+<div id="gift">🎁 Tap to Open Gift</div>
+
+<script>
+  document.getElementById("gift").onclick = function () {
+    document.body.innerHTML = `
+      <h1 style="text-align:center;">
+        🎉 HAPPY NEW YEAR 2026 🎉<br><br>
+        <span style="font-size:18px;">— Yug Patel 😎</span>
+      </h1>
+    `;
+    document.body.style.background =
+      "radial-gradient(circle, #ffcc00, #ff0066, #6600ff)";
+  };
+</script>
+
+</body>
+</html>
